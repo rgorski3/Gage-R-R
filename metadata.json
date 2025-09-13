@@ -1,0 +1,5 @@
+{
+  "name": "Gage R&R Calculator",
+  "description": "A web application to perform Gage Repeatability and Reproducibility (R&R) calculations using both the Range & Average method and the ANOVA method, based on provided measurement data.",
+  "requestFramePermissions": []
+}
